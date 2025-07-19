@@ -6,163 +6,54 @@ updated: 2024-12-19
 
 TeXは、高品質な数式や文書の組版を行うためのシステムです。特に数学や科学技術文書の作成に適しています。
 
-## インストール方法
+# 導入ガイド
 
-### Windows
+## 導入方法の選択肢
+TeXは色々な利用方法があります.
 
-#### TeX Live
-1. [TeX Live公式サイト](https://www.tug.org/texlive/)からインストーラーをダウンロード
-2. インストーラーを実行（管理者権限が必要）
-3. フルインストールを推奨（約4GB）
-4. インストール完了後、環境変数PATHに追加
+- 今すぐ試したい
+	- 👉 Web App [TeXWiki: TeXをWebで](https://texwiki.texjp.org/?TeX%E3%82%92Web%E3%81%A7)
+		- ☑️ メリット
+			- web経由なので、環境の構築不要
+			- 他人との同時編集が可能な場合がある
+		- ⚠️ デメリット
+			- internet必須
+			- 編集環境を選べない
+			- 一部有料の可能性がある
+- 自分のPCで組み版したい
+	- 👉 Install
+		- ☑️ メリット	
+			- 基本的に無料
+			- 好きな環境で編集で可能
+			- オフライン編集も可能
+		- ⚠️ デメリット
+			- 手順が少し複雑
+			- 記憶容量を一定消費
+			- 環境依存性の発現
 
-#### MiKTeX
-1. [MiKTeX公式サイト](https://miktex.org/)からインストーラーをダウンロード
-2. インストーラーを実行
-3. 必要に応じてパッケージを自動インストール
+## Installガイド
+### Windows向け
+- [TeXWiki: TeXLive for Windows](https://texwiki.texjp.org/?TeX%20Live%2FWindows)
+#### 補足
+- Windows向けの開発環境を利用する場合はこちらを利用
+- wsl内で利用する場合は、下のLinux向けのガイドを利用
 
-### macOS
+### Mac向け
+- [TexWiki: MacTeX](https://texwiki.texjp.org/?MacTeX)
+- [TeXWiki: TeXLive for Mac](https://texwiki.texjp.org/?TeX%20Live%2FMac)
 
-#### MacTeX
-```bash
-# Homebrewを使用
-brew install --cask mactex
+#### Linux 向け
+- [TeXWiki: for Linux](https://texwiki.texjp.org/Linux)
 
-# または公式インストーラーを使用
-# https://www.tug.org/mactex/ からダウンロード
-```
+# 用語解説
+- CTAN
+> CTAN (Comprehensive TeX Archive Network) は TeX に関連するファイルやソフトウェアを収集したウェブサイトの集合体です．CTAN には中心的な役割を果たすサイトが1つあり，このサイトが CTAN の扱っているデータの管理をしていますが，数多くのサイトがそのデータを同期（ミラーリング）してユーザが快適にコンテンツをダウンロードできるようにしています．
+[TeXWiki: CTAN](https://texwiki.texjp.org/?CTAN)
 
-### Linux
+- TeXLive
+> TeX Liveは、LaTeXやその他のTeX関連ツールを含む統合的なディストリビューションです。TeX文書の作成、コンパイル、出力（PDF、DVI、PostScriptなど）を行うための環境を提供します。特に、多くのプラットフォーム（BSD UNIX、System V、macOS、WindowsやLinuxのディストリビューションなど）で利用可能で、初心者から上級者まで幅広いユーザーに対応しています。
+[Wikipedia: TeXLive](https://ja.wikibooks.org/wiki/TeX/TeX_Live)
 
-#### TeX Live
-```bash
-# Ubuntu/Debian
-sudo apt-get install texlive-full
-
-# CentOS/RHEL
-sudo yum install texlive-scheme-full
-
-# Arch Linux
-sudo pacman -S texlive-most
-```
-
-## エディタの設定
-
-### VS Code / Cursor
-1. **LaTeX Workshop**拡張機能をインストール
-2. 設定例：
-```json
-{
-    "latex-workshop.latex.tools": [
-        {
-            "name": "latexmk",
-            "command": "latexmk",
-            "args": [
-                "-pdf",
-                "-interaction=nonstopmode",
-                "-synctex=1",
-                "%DOC%"
-            ]
-        }
-    ],
-    "latex-workshop.latex.recipes": [
-        {
-            "name": "latexmk",
-            "tools": [
-                "latexmk"
-            ]
-        }
-    ],
-    "latex-workshop.view.pdf.viewer": "tab"
-}
-```
-
-### TeXstudio
-1. [TeXstudio公式サイト](https://www.texstudio.org/)からダウンロード
-2. インストール後、設定でTeXのパスを確認
-
-## 基本的な使用方法
-
-### 最小限のLaTeX文書
-```latex
-\documentclass{article}
-\usepackage[utf8]{inputenc}
-\usepackage{amsmath}
-
-\title{タイトル}
-\author{著者名}
-\date{\today}
-
-\begin{document}
-
-\maketitle
-
-\section{はじめに}
-
-これは基本的なLaTeX文書です。
-
-\section{数式の例}
-
-インライン数式: $E = mc^2$
-
-ディスプレイ数式:
-\begin{equation}
-    \int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
-\end{equation}
-
-\end{document}
-```
-
-### コンパイル方法
-```bash
-# PDFを生成
-pdflatex document.tex
-
-# または latexmk を使用
-latexmk -pdf document.tex
-```
-
-## よく使うパッケージ
-
-### 日本語対応
-```latex
-\usepackage[utf8]{inputenc}
-\usepackage{CJKutf8}
-\usepackage{luatexja}  % LuaLaTeX使用時
-```
-
-### 数式
-```latex
-\usepackage{amsmath}
-\usepackage{amssymb}
-\usepackage{mathtools}
-```
-
-### 図表
-```latex
-\usepackage{graphicx}
-\usepackage{float}
-\usepackage{booktabs}
-```
-
-## トラブルシューティング
-
-### よくある問題
-
-1. **文字化け**
-   - エンコーディングをUTF-8に設定
-   - 日本語フォントの確認
-
-2. **パッケージが見つからない**
-   - TeX Live Managerでパッケージをインストール
-   - MiKTeX Consoleでパッケージを追加
-
-3. **コンパイルエラー**
-   - ログファイル（.log）を確認
-   - 構文エラーの修正
-
-## 参考資料
-
-- [TeX Users Group](https://www.tug.org/)
-- [LaTeX2e リファレンスマニュアル](https://www.latex-project.org/help/documentation/)
-- [TeX Wiki](https://texwiki.texjp.org/) 
+# リンク
+- [日本語 TeX 開発コミュニティ公式ドキュメント集](https://www.texjp.org/)
+- [TeX Wiki](https://texwiki.texjp.org/)
