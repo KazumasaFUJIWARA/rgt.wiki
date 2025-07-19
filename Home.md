@@ -9,36 +9,19 @@ updated: 2024-12-19
 # 組版ソフトの導入
 
 ## 導入方法の選択肢
-Typstは色々な利用方法があります.
+色々な利用方法があります.
 
-- 今すぐ試したい
-	- 👉 Web App [Typst](https://typst.app/)
-		- ☑️ メリット
-			- web経由なので、環境の構築不要
-			- リアルタイムプレビュー
-			- 無料で利用可能
-			- テンプレートが豊富
-            - 複数人の同時編集可能
-		- ⚠️ デメリット
-			- internet必須
-			- 編集環境を選べない
-			- ファイルサイズ制限
-- 自分のPCで組み版したい
-	- 👉 Install
-		- ☑️ メリット	
-			- 基本的に無料
-			- 好きな環境で編集で可能
-			- オフライン編集も可能
-		- ⚠️ デメリット
-			- 手順が少し複雑
-			- 記憶容量を一定消費
-			- 環境依存性の発現
+**Web App**: 今すぐ試したい/ 短期的, 限定的に使いたい/ 環境依存性を持たせたくない
+- [TeXWiki:TeXをWebで](https://texwiki.texjp.org/?TeX%E3%82%92Web%E3%81%A7) 
+- [Typst](https://typst.app/)
 
-## Installの手順
-- [TeXの導入](tex-install.md) - TeX/LaTeXの導入と設定方法
-- [Typstの導入](typst-install.md) - Typstの導入と設定方法
+**Install**: 自分のPCで組み版したい/ 長中期的に運用したい/ 自分の環境で組み版したい
+- [TeXのInstall](tex-install.md) - TeX/LaTeXの導入と設定方法
+- [TypstのInstall](typst-install.md) - Typstの導入と設定方法
 
-## 関連リンク
+## 開発環境
+
+# 関連リンク
 
 - [メインリポジトリ](../)
 - [README](../README.md) 
