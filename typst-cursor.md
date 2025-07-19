@@ -14,14 +14,13 @@
 ## Typst拡張機能
 - 拡張機能**Tinymist Typst**をinstall
 	- 念の為, 再起動
-	- `typ`を起動すると、ファイルの上部でpreviewを選択できるようになる
+	- `typ`を起動すると、ファイルの上部でpreviewを選択できるようになる.
 
 ## スニペット設定
 ### `typst.json`を設置
 1. `Ctrl-Shift-p`で`Snippets:Configuration Snippet`を選択
 1. `typst`を選択
-1. スニペットファイルを適用
-	- ファイル: `snippet/typst.json`
+1. スニペットファイル [snippet/typst.json](snippet/typst.json)を貼り付け
 
 ### 使用方法
 例えば`alpha`と入力すると,
