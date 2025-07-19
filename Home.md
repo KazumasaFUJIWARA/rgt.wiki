@@ -11,15 +11,16 @@ updated: 2024-12-19
 ## 導入方法の選択肢
 色々な利用方法があります.
 
-**Web App**: 今すぐ試したい/ 短期的, 限定的に使いたい/ 環境依存性を持たせたくない
+**Web App**: `今すぐ試したい` `限定的でも楽に使いたい` `環境依存性を持たせたくない`
 - [TeXWiki:TeXをWebで](https://texwiki.texjp.org/?TeX%E3%82%92Web%E3%81%A7) 
 - [Typst](https://typst.app/)
 
-**Install**: 自分のPCで組み版したい/ 長中期的に運用したい/ 自分の環境で組み版したい
+**Install**: `自分の環境で組み版したい` `組み版設定を細かく指定したい`
 - [TeXのInstall](tex-install.md) - TeX/LaTeXの導入と設定方法
 - [TypstのInstall](typst-install.md) - Typstの導入と設定方法
 
 ## 開発環境
+- [CursorのTypst用設定](typst-cursor.md)
 
 # 関連リンク
 
